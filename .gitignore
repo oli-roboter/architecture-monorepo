@@ -1,0 +1,116 @@
+# ---------------------------------------------------------------
+# Node.js / TypeScript
+# ---------------------------------------------------------------
+node_modules/
+dist/
+build/
+out/
+*.tsbuildinfo
+.npm/
+.pnpm-store/
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+.turbo/
+.nx/cache/
+.eslintcache
+.cache/
+coverage/
+.nyc_output/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---------------------------------------------------------------
+# Go
+# ---------------------------------------------------------------
+# Compiled binaries and test artefacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.txt
+cover.out
+bin/
+# Workspace file is personal; go.mod / go.sum ARE committed
+go.work
+go.work.sum
+vendor/
+
+# ---------------------------------------------------------------
+# Terraform
+# ---------------------------------------------------------------
+# Provider plugins and module cache
+.terraform/
+# State is stored remotely; never commit local state or backups
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+# Variable files can hold secrets; commit *.tfvars.example instead
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+*.tfplan
+# NOTE: .terraform.lock.hcl IS committed (pins provider versions)
+
+# ---------------------------------------------------------------
+# Environment & secrets
+# ---------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.aws/
+
+# ---------------------------------------------------------------
+# Docker / local runtime data
+# ---------------------------------------------------------------
+docker-compose.override.yml
+compose.override.yml
+.docker-data/
+tmp/
+*.log
+
+# ---------------------------------------------------------------
+# Editors & OS
+# ---------------------------------------------------------------
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.swp
+*.swo
+*~
+
+# ---------------------------------------------------------------
+# Claude Code (personal settings only; shared skills stay tracked)
+# ---------------------------------------------------------------
+.claude/settings.local.json
+
+# ---------------------------------------------------------------
+# Nix / direnv
+# ---------------------------------------------------------------
+.direnv/
+result
+result-*
+
+# Claude Code agent worktrees
+.claude/worktrees/
